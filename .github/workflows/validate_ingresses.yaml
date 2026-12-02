@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v4.1.1
+      uses: actions/checkout@v7
 
     - name: Fetch tags for comparison
       run: |
@@ -20,7 +20,7 @@ jobs:
         creds: ${{ secrets.AZURE_AKS }}
 
     - name: Set the target AKS cluster
-      uses: Azure/aks-set-context@v4.0.0
+      uses: Azure/aks-set-context@v5
       with:
         cluster-name: microservices
         resource-group: kubernetes
